@@ -1,0 +1,6 @@
+*.py text eol=lf
+*.md text eol=lf
+*.vbs text eol=crlf
+*.xls binary
+*.png binary
+*.ico binary
