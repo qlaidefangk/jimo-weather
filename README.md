@@ -1,4 +1,4 @@
-﻿# 即墨天气 · 桌面小组件
+# 即墨天气 · 桌面小组件
 
 一个常驻 Windows 桌面的天气卡片，显示 **山东省青岛市即墨区** 的实时天气、空气质量、未来 6 小时和未来 4 天预报。
 
@@ -6,11 +6,18 @@
 
 ![预览](preview.png)
 
+## 下载
+
+Windows 10 / 11 64 位单文件版，无需安装 Python：
+
+- [JimoWeather-v3.6.exe](https://github.com/qlaidefangk/jimo-weather/releases/download/v3.6/JimoWeather-v3.6.exe)
+- [v3.6 发布页](https://github.com/qlaidefangk/jimo-weather/releases/tag/v3.6)
+
 ## 立即使用
 
 ### exe 单文件版
 
-双击 **`即墨天气.exe`** 即可，不需要安装 Python。
+双击 **`JimoWeather-v3.6.exe`**（本地构建时文件名为 `即墨天气.exe`）即可，不需要安装 Python。
 
 - 首次运行若出现 SmartScreen 提示，点击“更多信息” → “仍要运行”
 - 配置、天气缓存和日志保存在 exe 同目录的 `data` 文件夹
